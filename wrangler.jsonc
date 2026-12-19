@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lich-ca-nhan",
+  "main": "src/index.js",
+  "compatibility_date": "2025-01-01",
+  "assets": {"directory": "./public", "binding": "ASSETS"},
+  "d1_databases": [{"binding":"DB","database_name":"lich-ca-nhan","database_id":"REPLACE_WITH_DATABASE_ID"}]
+}
