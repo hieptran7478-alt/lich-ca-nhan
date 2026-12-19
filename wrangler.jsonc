@@ -4,5 +4,5 @@
   "main": "src/index.js",
   "compatibility_date": "2025-01-01",
   "assets": {"directory": "./public", "binding": "ASSETS"},
-  "d1_databases": [{"binding":"DB","database_name":"lich-ca-nhan","database_id":"REPLACE_WITH_DATABASE_ID"}]
+  "d1_databases": [{"binding":"DB","database_name":"lich-ca-nhan","database_id":"192b21e2-4765-48b4-99f3-20d0db328a1d"}]
 }
